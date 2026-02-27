@@ -1,0 +1,36 @@
+# Virtual environments
+venv/
+env/
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# SQLite database (generated at runtime)
+*.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# NLTK data (downloaded at runtime)
+nltk_data/
+
+# Byte-compiled
+*.pyc
+
+# Logs
+*.log
