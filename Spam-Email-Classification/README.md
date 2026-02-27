@@ -18,11 +18,13 @@
 <div align="center">
 
 ### 🏠 Home Page
+
 <img src="../screenshots/home-page.png" alt="Home Page" width="90%"/>
 
 <br/><br/>
 
 ### 🔍 Spam Classifier
+
 <img src="../screenshots/classifier.png" alt="Classifier" width="90%"/>
 
 </div>
@@ -43,13 +45,13 @@
 
 ## 🛠️ Tech Stack
 
-| Layer | Technology |
-|:-----:|:----------:|
-| **Backend** | Python 3, Flask |
-| **Frontend** | HTML5, CSS3, JavaScript, Bootstrap 4 |
-| **ML / NLP** | scikit-learn, NLTK, TF-IDF, Naive Bayes |
-| **Database** | SQLite (built-in) |
-| **Serialization** | Pickle (model & vectorizer) |
+|       Layer       |               Technology                |
+| :---------------: | :-------------------------------------: |
+|    **Backend**    |             Python 3, Flask             |
+|   **Frontend**    |  HTML5, CSS3, JavaScript, Bootstrap 4   |
+|   **ML / NLP**    | scikit-learn, NLTK, TF-IDF, Naive Bayes |
+|   **Database**    |            SQLite (built-in)            |
+| **Serialization** |       Pickle (model & vectorizer)       |
 
 ---
 
